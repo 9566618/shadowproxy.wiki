@@ -6,7 +6,7 @@
 
 ## 本Wiki仅用于介绍个人透明网关配置，主路由模式，根据域名分流，稳定运行。
 
-个人配置：光猫修改成桥接模式，后接OpenWRT软路由设备，由OpenWRT PPoPE拨号获取真实IPv4，而后在OpenWRT上安装Shadowproxy，OpenVPN Server，后接交换机，连接所有设备网线。当OpenVPN客户端连接到OpenWRT时，能自动通过OpenWRT设备上的透明代理服务实现网络自由访问（非常适合帮助什么都不懂的家里人，保持一致的三观）。
+个人配置：光猫修改成桥接模式，后接OpenWRT软路由设备，由OpenWRT PPoPE拨号获取真实IPv4，而后在OpenWRT上安装Shadowproxy，OpenVPN Server，后接交换机，连接所有设备网线。即使在户外，当OpenVPN客户端连接到OpenWRT时，能自动通过OpenWRT设备上的透明代理服务实现网络自由访问（非常适合帮助什么都不懂的家里人，保持一致的三观）。
 
 ![image](https://github.com/user-attachments/assets/084473df-e2ec-4133-936b-d5c9d2f92c86)
 
