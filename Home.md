@@ -1,5 +1,7 @@
 # OpenWRT透明网关配置
 
+# 2025-07-26
+从`OpenVPN`转为`Wireguard`，相比较之下，wireguard更稳定，且没有重连问题，OpenVPN在iphone上的客户端会反复断开重连。
 
 更新于2024-12-15 
 * 目前v0.0.5版本已经稳定，解决了部分dns解析错误，做了一些优化，基本上的优化已经合并在shadowsocks-rust官方repo中，如果对本Repo中的binary文件存有安全疑虑的同学可以使用官方文件编译即可，注意编译时添加需要的feature。
